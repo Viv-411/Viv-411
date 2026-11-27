@@ -85,7 +85,9 @@ At public courts the rule is "play a game, then rotate off," but nobody likes be
 3. After a minute of prep, you take turns giving six timed speeches over live voice. Only the current speaker's mic is on.
 4. Each speech is transcribed. At the end, an AI judge (Gemini) reads the whole debate, writes a ballot with scores and feedback, and both ratings update.
 
-Built with React, Firebase, LiveKit for voice, and serverless functions that run the debate clock, matchmaking and judging so nobody can fake a result. · [Code](https://github.com/Viv-411/jalpa)
+Built with React, Firebase, LiveKit for voice, and serverless functions that run the debate clock, matchmaking and judging so nobody can fake a result.
+
+▶ **[Try it live](https://jalpadebate.vercel.app)** · [Code](https://github.com/Viv-411/jalpa)
 
 <br>
 
