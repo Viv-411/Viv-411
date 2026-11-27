@@ -76,7 +76,7 @@ At public courts the rule is "play a game, then rotate off," but nobody likes be
 
 <br>
 
-##Jalpa
+## Jalpa
 
 **Online one-on-one voice debates, judged by AI and ranked with Elo, so you can practice debate any time without needing a partner or a judge.**
 
